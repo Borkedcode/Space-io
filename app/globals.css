@@ -1,12 +1,20 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #000000;      /* background gelap */
+  --foreground: #ffd700;      /* teks kuning */
+  --font-color: #ffd700;      /* variable warna teks */
 }
+
+.footer {
+  background-color: #000; /* hitam */
+  color: yellow;          /* kuning */
+  padding: 1rem;
+}
+
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #000000;
+    --foreground: #ffd700;
   }
 }
 
@@ -17,9 +25,9 @@ body {
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--font-color) !important;
+  background: var(--background) !important;
+  font-family: var(--font-michroma), sans-serif !important;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -30,13 +38,56 @@ body {
   margin: 0;
 }
 
+/* --- LINK --- */
 a {
-  color: inherit;
+  color: var(--font-color) !important;
   text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+/* --- NAVBAR HEADER: warna hitam + teks kuning --- */
+.navbar,
+header,
+#header {
+  background-color: #000000 !important;
+  border-bottom: 2px solid #ffd700;
+}
+
+.navbar *,
+header *,
+#header * {
+  color: #ffd700 !important;
+}
+
+/* For Contact Section Start */
+#contact {
+  background: url(/images/map.jpg);
+  background-size: cover;       
+  background-repeat: no-repeat;  
+  background-position: center; 
+}
+/* For Contact Section End */
+
+/* For Footer Start */
+#footer ul li a {
+  color: var(--font-color) !important;
+  font-weight: 500;
+  text-decoration: none;
+}
+#footer ul li a:hover {
+  text-decoration: underline;
+}
+
+:root {
+  font-family: var(--font-michroma), sans-serif;
+}
+
+body {
+  font-family: var(--font-michroma), sans-serif !important;
+}
+
+.carousel-caption h1,
+.carousel-caption p,
+.carousel-caption * {
+  color: #ffd700 !important;
+  text-shadow: 0 0 8px rgba(0,0,0,0.7);
 }
